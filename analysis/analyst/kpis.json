@@ -1,0 +1,130 @@
+{
+  "years": [
+    {
+      "year": 2020,
+      "sales": 484247.4981,
+      "profit": 49543.9741,
+      "margin": 0.1023,
+      "orders": 969,
+      "customers": 595,
+      "aov": 499.7394,
+      "units": 7581,
+      "sales_yoy": null,
+      "profit_yoy": null
+    },
+    {
+      "year": 2021,
+      "sales": 470532.509,
+      "profit": 61618.6037,
+      "margin": 0.131,
+      "orders": 1038,
+      "customers": 573,
+      "aov": 453.3068,
+      "units": 7979,
+      "sales_yoy": -0.0283,
+      "profit_yoy": 0.2437
+    },
+    {
+      "year": 2022,
+      "sales": 609205.598,
+      "profit": 81795.1743,
+      "margin": 0.1343,
+      "orders": 1315,
+      "customers": 638,
+      "aov": 463.2742,
+      "units": 9837,
+      "sales_yoy": 0.2947,
+      "profit_yoy": 0.3274
+    },
+    {
+      "year": 2023,
+      "sales": 733215.2552,
+      "profit": 93439.2696,
+      "margin": 0.1274,
+      "orders": 1687,
+      "customers": 693,
+      "aov": 434.6267,
+      "units": 12476,
+      "sales_yoy": 0.2036,
+      "profit_yoy": 0.1424
+    }
+  ],
+  "totals": {
+    "sales": 2297200.8603,
+    "profit": 286397.0217,
+    "margin": 0.1247,
+    "orders": 5009,
+    "customers": 793,
+    "aov": 458.6147,
+    "units": 37873
+  },
+  "month_index": [
+    {
+      "month": 1,
+      "index": 49.5863
+    },
+    {
+      "month": 2,
+      "index": 31.2126
+    },
+    {
+      "month": 3,
+      "index": 107.0897
+    },
+    {
+      "month": 4,
+      "index": 71.9635
+    },
+    {
+      "month": 5,
+      "index": 80.9832
+    },
+    {
+      "month": 6,
+      "index": 79.7764
+    },
+    {
+      "month": 7,
+      "index": 76.9135
+    },
+    {
+      "month": 8,
+      "index": 83.0806
+    },
+    {
+      "month": 9,
+      "index": 160.7086
+    },
+    {
+      "month": 10,
+      "index": 104.6437
+    },
+    {
+      "month": 11,
+      "index": 184.1168
+    },
+    {
+      "month": 12,
+      "index": 169.9252
+    }
+  ],
+  "q4_share": 0.3822,
+  "ship_days": [
+    {
+      "mode": "Same Day",
+      "avg_days": 0.0455
+    },
+    {
+      "mode": "First Class",
+      "avg_days": 2.1881
+    },
+    {
+      "mode": "Second Class",
+      "avg_days": 3.2313
+    },
+    {
+      "mode": "Standard Class",
+      "avg_days": 5.0007
+    }
+  ]
+}

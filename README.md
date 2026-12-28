@@ -1,152 +1,91 @@
-# Tableau Sales and Customer Analytics Dashboard Project
+# Retail Sales Performance Dashboard
 
-## Overview
+Interactive analytics for a US retailer: **9,994 order lines · 5,009 orders · 793 customers · Jan 2020 – Dec 2023 · $2.30M sales · $286.4K profit (12.5% margin)**.
 
-This project demonstrates the complete lifecycle of building an interactive Tableau dashboard for sales and customer analysis. It showcases real-world data analysis techniques, visualization planning, interactivity, and KPI reporting
+A rebuild of my original Tableau dashboard as a fast static web app, backed by a reproducible Python analysis and a backtested 2024 forecast. The Tableau workbook and source files are kept in [`original/`](original/).
 
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/b77695f9-1688-4230-bfbe-7d25120aa244" alt="image" width="400" />
-</p>
+**Live dashboard:** https://arjunitdev.github.io/Sales-Dashboard-in-Tableau/
 
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/ff25d120-915e-47b8-b4f1-709eb76247ff" alt="image" width="400" />
-</p>
+![Profit by sub-category](docs/subcategory-profit.png)
 
+## Key insights
 
----
+1. **Discounting drives every loss.** All 1,871 loss-making lines were discounted, and no full-price line lost money. Margin is 29.5% at full price, 11.9% at 1–20% off, −15.3% at 21–40% off and −77.4% above 40% off. It turns negative at about **25% off**.
+2. **Revenue is growing faster than profit.** Sales rose 51% from 2020 to 2023 ($484K to $733K). In 2023 sales grew 20% and profit grew 14%, so the margin slipped from 13.4% to 12.7%.
+3. **Ten states lose money.** They carry 30.7% of sales and lose $98.2K, which wipes out a third of company profit. Texas (−$25.7K), Ohio, Pennsylvania and Illinois lose the most. Their sales-weighted discount is 31.9%, against 6.1% in every other state.
+4. **Regional gaps come from pricing, not demand.** At full price every region earns 27–31%. Central sells 25.8% of its revenue at more than 20% off (West: 2.4%), so it ends at a 7.9% margin against 14.9% for West.
+5. **Furniture barely pays.** It is 32% of sales at a 2.5% margin. Tables lose $17.7K, and Copiers earn $55.6K at a 37% margin on 6.5% of sales.
+6. **Growth comes from existing customers.** First-time customers fell from 595 (2020) to 11 (2023). Orders per active customer rose from 1.6 to 2.4 while the average order fell from $500 to $435.
+7. **Revenue is concentrated in a few customers.** The top 20% of customers bring 48.2% of sales. 131 "At risk" customers, high value but quiet for 235 days on average, hold 24.8% of sales.
+8. **Q4 is 37–39% of every year.** September, November and December alone bring 42.9% of sales, and February is the quietest month.
 
-## Project Objectives
+![US profit margin by state](docs/state-margin-map.png)
 
-- Understand stakeholder requirements
-- Design a structured, user-friendly dashboard
-- Build KPIs and visualizations with interactive filters
-- Analyze sales performance and customer behavior
-- Deliver insights through clean and functional visual storytelling
+## 2024 forecast
 
----
+**$873K for 2024 (+19% on 2023)**, from a Holt-Winters model on log sales with a damped trend and monthly seasonality. Each month has an 80% prediction interval from 5,000 bootstrap simulations.
 
-## Project Workflow
+| Model, backtested on 2023 (12 months ahead) | MAPE |
+|---|---|
+| **Holt-Winters ETS (chosen)** | **20.7%** |
+| Log-linear trend + month effects | 22.0% |
+| Seasonal naive (baseline) | 24.5% |
+| SARIMA(0,1,1)(0,1,1)₁₂ | 27.6% |
 
-### 1. Introduction and Real-World Relevance
-- Overview of how Tableau is used in business environments
-- Key focus areas: KPI tracking, dashboard design, interactivity
+The forecast beats the baseline, though not by much, so any single month can miss by about a fifth.
 
-### 2. Phases Compared to Construction
-- **Foundation**: Data preparation
-- **Framework**: Chart and layout design
-- **Finishing**: Formatting and interactivity
+![2024 forecast](docs/forecast.png)
 
-### 3. Requirement Gathering & Chart Planning
-- Identify user needs (e.g., sales managers, executives)
-- Select appropriate visualizations (bar charts, KPIs, sparklines, etc.)
+![Margin by discount level](docs/discount-margin.png)
 
-### 4. Dashboard Mockup and Design
-- Create a wireframe to plan layout, navigation, and visual hierarchy
-- Define design principles: consistent spacing, alignment, and color themes
+## The dashboard
 
-### 5. Data Modeling and Preparation
-- Import datasets (Excel/CSV/SQL)
-- Use joins or relationships to link multiple tables
-- Build calculated fields and time-based hierarchies
+- **Filters:** year, region → state, category → sub-category and segment. Every chart and KPI recomputes in the browser, and clicking a bar or a state filters too. Filters are kept in the URL so a view can be shared.
+- **KPIs:** sales, profit, margin, orders, AOV and customers, each with change vs the prior year and a monthly sparkline.
+- **Views:**
+  - Key findings
+  - Sales and profit trend
+  - Seasonality index
+  - Profit by sub-category
+  - Margin by discount level
+  - US state margin map
+  - Region × year margin heatmap
+  - Top and bottom 10 products
+  - 2024 forecast
+  - RFM customer segments and cohort retention
+- **Design:** light and dark themes, a colour-blind-safe palette and a table view behind every chart.
 
-### 6. Year-Over-Year Sales Comparison
-- Create parameters to allow dynamic year selection
-- Calculate current and previous year sales and growth
+## Stack
 
-### 7. KPI Section with Sparklines
-- KPIs for Total Sales, YOY Growth, and Profit Margin
-- Add sparklines to show trends over time for each KPI
+| Layer | Tools |
+|---|---|
+| Analysis | Python, pandas, statsmodels (ETS, SARIMA, STL), SciPy, scikit-learn |
+| App | Vite 8, React 19, TypeScript (strict), Tailwind CSS 4, Apache ECharts 6 |
+| Hosting | Static build, deployed to GitHub Pages by `.github/workflows/deploy-pages.yml` |
 
-### 8. Subcategory and Profit Analysis
-- Build bar charts comparing product subcategories
-- Visualize profitability across different business areas
+```bash
+# rebuild data, analyses and dashboard JSON
+pip install -r analysis/requirements.txt
+python analysis/run_all.py
 
-### 9. Weekly Trend Analysis
-- Line charts for weekly sales and profit trends
-- Add average reference lines to highlight fluctuations
+# run the dashboard
+cd dashboard && npm ci && npm run dev
+```
 
-### 10. Dashboard Structure Planning
-- Arrange KPI and charts using containers
-- Organize flow from summary to detailed insights
+## Repository
 
-### 11. Visual Assembly
-- Place all visualizations on dashboard layout
-- Ensure clean alignment and spacing
+```
+analysis/   build_data.py (cleans and joins the source CSVs) · analyst/ · scientist/ · run_all.py
+dashboard/  web app (src/), data the app reads (public/data/)
+original/   Tableau workbook, screenshots and source data from the first version
+docs/       chart images used above
+```
 
-### 12. Formatting and Branding
-- Add section titles, tooltips, and labels
-- Style fonts, colors, and legends for clarity
+## Notes
 
-### 13. Interactivity and Filters
-- Add dropdown filters (Region, Category, Year)
-- Implement click-to-filter actions and highlight functionality
+- **Data:** Superstore-style sample retail data (US only), taken from the original project's source files. The CSVs use `;`, Windows-1252 encoding and day-first dates. 32 product IDs repeat with different names; the first name is kept. Postal codes are padded to 5 digits.
+- **Discounts:** the findings describe what happened, not what changing a discount would do, because discounts are not randomly assigned. There are no lines between 20% and 30% off, so the 25% break-even is interpolated.
+- **Customers:** 75% of customers first appear in 2020, when the data starts, so acquisition trends are only indicative.
+- **Reproducibility:** every number above comes from `analysis/analyst/analysis.py` or `analysis/scientist/analysis.py`. Their write-ups are in each folder's `findings.md`.
 
----
-
-## Customer Dashboard Extension
-
-### 14. Understanding Customer Metrics
-- Define goals for customer segmentation and profiling
-- Select visualizations based on user requirements
-
-### 15. Customer Order Distribution
-- Histogram showing distribution of customer order frequencies
-- Identify retention opportunities and engagement levels
-
-### 16. Top 10 Customer Table
-- Create ranked table with sales, profit, and order count
-- Use dynamic ranking calculations and conditional formatting
-
-### 17. Layout and Final Design
-- Assemble a separate customer-focused dashboard
-- Format for clarity, ease of use, and brand alignment
-
-### 18. Interactivity and Navigation
-- Add clickable icons and navigation buttons
-- Link dashboards for seamless user experience
-
----
-
-## Final Deliverables
-
-- **Sales Dashboard**: KPIs, sales trends, subcategory analysis
-- **Customer Dashboard**: Top customers, order patterns, interactive filtering
-- Responsive layout, polished UI, and fully interactive experience
-
----
-
-## Key Takeaways
-
-- Tableau project design follows a logical, structured process
-- Data preparation and user requirement analysis are crucial
-- Effective visual storytelling enhances decision-making
-- Interactivity improves user engagement and dashboard usability
-
----
-
-## Possible Enhancements
-
-- Add forecasting using built-in Tableau models
-- Include geographic mapping (e.g., sales by region)
-- Embed external data sources via APIs
-
----
-
-## Tools Used
-
-- Tableau Desktop (v202x)
-- Excel / CSV Data Sources
-- Parameter controls, filters, containers, actions
-
----
-
-## Author
-
-Arjun S.  
-Graduate Student CSU chico
-
----
-
-
-
-
+**Author:** Arjun S.

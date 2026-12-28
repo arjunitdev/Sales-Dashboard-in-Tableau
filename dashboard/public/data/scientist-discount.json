@@ -1,0 +1,85 @@
+{
+  "bands": [
+    {
+      "band": "0%",
+      "lines": 4798,
+      "sales": 1087908.47,
+      "profit": 320987.6032,
+      "margin": 0.2951
+    },
+    {
+      "band": "1-20%",
+      "lines": 3803,
+      "sales": 846522.2405,
+      "profit": 100785.4745,
+      "margin": 0.1191
+    },
+    {
+      "band": "21-40%",
+      "lines": 460,
+      "sales": 234137.8978,
+      "profit": -35817.4655,
+      "margin": -0.153
+    },
+    {
+      "band": "41-80%",
+      "lines": 933,
+      "sales": 128632.252,
+      "profit": -99558.5905,
+      "margin": -0.774
+    }
+  ],
+  "breakeven_discount": 0.254,
+  "loss_lines": 1871,
+  "loss_total": -156131.2857,
+  "loss_by_subcategory": [
+    {
+      "name": "Binders",
+      "loss": -38510.4964
+    },
+    {
+      "name": "Tables",
+      "loss": -32412.1483
+    },
+    {
+      "name": "Machines",
+      "loss": -30118.6682
+    },
+    {
+      "name": "Bookcases",
+      "loss": -12152.206
+    },
+    {
+      "name": "Chairs",
+      "loss": -9880.8413
+    },
+    {
+      "name": "Appliances",
+      "loss": -8629.6412
+    },
+    {
+      "name": "Phones",
+      "loss": -7530.6235
+    },
+    {
+      "name": "Furnishings",
+      "loss": -6490.9134
+    },
+    {
+      "name": "Storage",
+      "loss": -6426.3038
+    },
+    {
+      "name": "Supplies",
+      "loss": -3015.6219
+    },
+    {
+      "name": "Accessories",
+      "loss": -930.6265
+    },
+    {
+      "name": "Fasteners",
+      "loss": -33.1952
+    }
+  ]
+}

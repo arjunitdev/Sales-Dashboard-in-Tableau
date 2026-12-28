@@ -1,0 +1,455 @@
+{
+  "method": "Holt-Winters ETS (log, damped additive trend, seasonal) (refit on 2020-01..2023-12)",
+  "backtest": {
+    "metric": "MAPE",
+    "value": 20.6521,
+    "test_period": "2023-01..2023-12",
+    "baseline": "seasonal naive",
+    "baseline_value": 24.5189,
+    "candidates": [
+      {
+        "name": "seasonal naive",
+        "mape": 24.5189
+      },
+      {
+        "name": "seasonal naive x YoY growth",
+        "mape": 27.622
+      },
+      {
+        "name": "Holt-Winters ETS (log, damped additive trend, seasonal)",
+        "mape": 20.6521
+      },
+      {
+        "name": "SARIMA(0,1,1)(0,1,1)12 on log",
+        "mape": 27.6473
+      },
+      {
+        "name": "Regression: log-linear trend + month dummies",
+        "mape": 21.9961
+      }
+    ]
+  },
+  "series": [
+    {
+      "month": "2020-01",
+      "actual": 14236.895,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-02",
+      "actual": 4519.892,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-03",
+      "actual": 55691.009,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-04",
+      "actual": 28295.345,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-05",
+      "actual": 23648.287,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-06",
+      "actual": 34595.1276,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-07",
+      "actual": 33946.393,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-08",
+      "actual": 27909.4685,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-09",
+      "actual": 81777.3508,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-10",
+      "actual": 31453.393,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-11",
+      "actual": 78628.7167,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-12",
+      "actual": 69545.6205,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-01",
+      "actual": 18174.0756,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-02",
+      "actual": 11951.411,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-03",
+      "actual": 38726.252,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-04",
+      "actual": 34195.2085,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-05",
+      "actual": 30131.6865,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-06",
+      "actual": 24797.292,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-07",
+      "actual": 28765.325,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-08",
+      "actual": 36898.3322,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-09",
+      "actual": 64595.918,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-10",
+      "actual": 31404.9235,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-11",
+      "actual": 75972.5635,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-12",
+      "actual": 74919.5212,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-01",
+      "actual": 18542.491,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-02",
+      "actual": 22978.815,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-03",
+      "actual": 51715.875,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-04",
+      "actual": 38750.039,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-05",
+      "actual": 56987.728,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-06",
+      "actual": 40344.534,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-07",
+      "actual": 39261.963,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-08",
+      "actual": 31115.3743,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-09",
+      "actual": 73410.0249,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-10",
+      "actual": 59687.745,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-11",
+      "actual": 79411.9658,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-12",
+      "actual": 96999.043,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-01",
+      "actual": 43971.374,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-02",
+      "actual": 20301.1334,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-03",
+      "actual": 58872.3528,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-04",
+      "actual": 36521.5361,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-05",
+      "actual": 44261.1102,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-06",
+      "actual": 52981.7257,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-07",
+      "actual": 45264.416,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-08",
+      "actual": 63120.888,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-09",
+      "actual": 87866.652,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-10",
+      "actual": 77776.9232,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-11",
+      "actual": 118447.825,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2023-12",
+      "actual": 83829.3188,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2024-01",
+      "actual": null,
+      "forecast": 34283.0871,
+      "lo": 26623.1338,
+      "hi": 48013.437
+    },
+    {
+      "month": "2024-02",
+      "actual": null,
+      "forecast": 20098.472,
+      "lo": 15607.8217,
+      "hi": 28147.8944
+    },
+    {
+      "month": "2024-03",
+      "actual": null,
+      "forecast": 80523.191,
+      "lo": 63458.2631,
+      "hi": 112772.6668
+    },
+    {
+      "month": "2024-04",
+      "actual": null,
+      "forecast": 54262.8165,
+      "lo": 42138.7441,
+      "hi": 75995.0306
+    },
+    {
+      "month": "2024-05",
+      "actual": null,
+      "forecast": 57919.8245,
+      "lo": 44978.6585,
+      "hi": 73584.6177
+    },
+    {
+      "month": "2024-06",
+      "actual": null,
+      "forecast": 58049.4322,
+      "lo": 45079.3083,
+      "hi": 73749.28
+    },
+    {
+      "month": "2024-07",
+      "actual": null,
+      "forecast": 57097.4947,
+      "lo": 44340.0652,
+      "hi": 79964.9978
+    },
+    {
+      "month": "2024-08",
+      "actual": null,
+      "forecast": 59163.3061,
+      "lo": 45944.3074,
+      "hi": 82858.1636
+    },
+    {
+      "month": "2024-09",
+      "actual": null,
+      "forecast": 119535.6663,
+      "lo": 92827.5249,
+      "hi": 167409.5958
+    },
+    {
+      "month": "2024-10",
+      "actual": null,
+      "forecast": 72204.4299,
+      "lo": 56902.454,
+      "hi": 101122.235
+    },
+    {
+      "month": "2024-11",
+      "actual": null,
+      "forecast": 134727.7543,
+      "lo": 104625.2166,
+      "hi": 188686.1037
+    },
+    {
+      "month": "2024-12",
+      "actual": null,
+      "forecast": 125209.7387,
+      "lo": 97233.8228,
+      "hi": 175356.1258
+    }
+  ],
+  "note": "Solid line is actual monthly sales 2020-2023; the 2024 line is the Holt-Winters ETS (log, damped additive trend, seasonal) forecast (total $873,075) and the band is the 80% prediction interval, so roughly 1 month in 5 should land outside it."
+}
