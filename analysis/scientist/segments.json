@@ -1,0 +1,92 @@
+{
+  "method": "RFM quintile scores (1-5) on recency (days to 2023-12-31), frequency (distinct orders) and monetary (sales); segments assigned by the ordered rules below.",
+  "as_of": "2023-12-31",
+  "segments": [
+    {
+      "name": "Champions",
+      "rule": "R score >= 4 and avg(F,M) score >= 4",
+      "customers": 134,
+      "share_customers": 0.169,
+      "share_sales": 0.2969,
+      "avg_recency_days": 25.2537,
+      "avg_orders": 9.0672,
+      "avg_sales": 5089.5383
+    },
+    {
+      "name": "Loyal",
+      "rule": "R score >= 3 and avg(F,M) score >= 3",
+      "customers": 191,
+      "share_customers": 0.2409,
+      "share_sales": 0.2849,
+      "avg_recency_days": 54.5864,
+      "avg_orders": 7.267,
+      "avg_sales": 3426.9586
+    },
+    {
+      "name": "Promising",
+      "rule": "R score >= 4 and avg(F,M) score < 3",
+      "customers": 94,
+      "share_customers": 0.1185,
+      "share_sales": 0.0478,
+      "avg_recency_days": 25.0426,
+      "avg_orders": 4.5426,
+      "avg_sales": 1167.4173
+    },
+    {
+      "name": "Needs attention",
+      "rule": "R score = 3 and avg(F,M) score < 3",
+      "customers": 57,
+      "share_customers": 0.0719,
+      "share_sales": 0.0295,
+      "avg_recency_days": 75.9474,
+      "avg_orders": 4.4386,
+      "avg_sales": 1187.0743
+    },
+    {
+      "name": "At risk",
+      "rule": "R score <= 2 and avg(F,M) score >= 3",
+      "customers": 131,
+      "share_customers": 0.1652,
+      "share_sales": 0.2482,
+      "avg_recency_days": 235.1069,
+      "avg_orders": 7.4656,
+      "avg_sales": 4351.783
+    },
+    {
+      "name": "Hibernating",
+      "rule": "R score <= 2 and avg(F,M) score < 3",
+      "customers": 186,
+      "share_customers": 0.2346,
+      "share_sales": 0.0928,
+      "avg_recency_days": 354.2419,
+      "avg_orders": 4.0215,
+      "avg_sales": 1146.0732
+    }
+  ],
+  "pareto": {
+    "top10_share_sales": 0.3088,
+    "top20_share_sales": 0.4815
+  },
+  "cohorts": [
+    {
+      "cohort": 2020,
+      "customers": 595,
+      "retained_next_year": 0.7345
+    },
+    {
+      "cohort": 2021,
+      "customers": 136,
+      "retained_next_year": 0.75
+    },
+    {
+      "cohort": 2022,
+      "customers": 51,
+      "retained_next_year": 0.8824
+    },
+    {
+      "cohort": 2023,
+      "customers": 11,
+      "retained_next_year": null
+    }
+  ]
+}

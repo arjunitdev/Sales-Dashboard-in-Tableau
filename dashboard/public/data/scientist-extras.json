@@ -1,0 +1,314 @@
+{
+  "backtest_detail": [
+    {
+      "name": "seasonal naive",
+      "mape": 24.5189,
+      "annual_2023_error_pct": -16.9131
+    },
+    {
+      "name": "seasonal naive x YoY growth",
+      "mape": 27.622,
+      "annual_2023_error_pct": 7.5738
+    },
+    {
+      "name": "Holt-Winters ETS (log, damped additive trend, seasonal)",
+      "mape": 20.6521,
+      "annual_2023_error_pct": -7.1898
+    },
+    {
+      "name": "SARIMA(0,1,1)(0,1,1)12 on log",
+      "mape": 27.6473,
+      "annual_2023_error_pct": 5.2366
+    },
+    {
+      "name": "Regression: log-linear trend + month dummies",
+      "mape": 21.9961,
+      "annual_2023_error_pct": -0.298
+    }
+  ],
+  "rolling_origin_1step_mape_2023": {
+    "seasonal naive": 24.5189,
+    "seasonal naive x YoY growth": 28.5294,
+    "Holt-Winters ETS (log, damped additive trend, seasonal)": 23.5928,
+    "SARIMA(0,1,1)(0,1,1)12 on log": 27.7192,
+    "Regression: log-linear trend + month dummies": 23.9441
+  },
+  "beats_seasonal_naive": true,
+  "pi_source": "Holt-Winters ETS (log, damped additive trend, seasonal)",
+  "forecast_2024_total": 873075.2134,
+  "forecast_2024_total_lo_sum": 679759.3204,
+  "forecast_2024_total_hi_sum": 1207660.1482,
+  "actual_2023_total": 733215.2552,
+  "stl_seasonal_strength": 0.8648,
+  "stl_trend_strength": 0.5575,
+  "month_share_of_sales": {
+    "1": 0.0413,
+    "2": 0.026,
+    "3": 0.0892,
+    "4": 0.06,
+    "5": 0.0675,
+    "6": 0.0665,
+    "7": 0.0641,
+    "8": 0.0692,
+    "9": 0.1339,
+    "10": 0.0872,
+    "11": 0.1534,
+    "12": 0.1416
+  },
+  "q4_share_by_year": {
+    "2020": 0.3709,
+    "2021": 0.3874,
+    "2022": 0.3876,
+    "2023": 0.382
+  },
+  "yearly": {
+    "2020": {
+      "sales": 484247.4981,
+      "profit": 49543.9741,
+      "orders": 969.0,
+      "customers": 595.0,
+      "margin": 0.1023,
+      "aov": 499.7394
+    },
+    "2021": {
+      "sales": 470532.509,
+      "profit": 61618.6037,
+      "orders": 1038.0,
+      "customers": 573.0,
+      "margin": 0.131,
+      "aov": 453.3068
+    },
+    "2022": {
+      "sales": 609205.598,
+      "profit": 81795.1743,
+      "orders": 1315.0,
+      "customers": 638.0,
+      "margin": 0.1343,
+      "aov": 463.2742
+    },
+    "2023": {
+      "sales": 733215.2552,
+      "profit": 93439.2696,
+      "orders": 1687.0,
+      "customers": 693.0,
+      "margin": 0.1274,
+      "aov": 434.6267
+    }
+  },
+  "category": {
+    "Furniture": {
+      "sales": 741999.7953,
+      "profit": 18451.2728,
+      "margin": 0.0249
+    },
+    "Office Supplies": {
+      "sales": 719047.032,
+      "profit": 122490.8008,
+      "margin": 0.1704
+    },
+    "Technology": {
+      "sales": 836154.033,
+      "profit": 145454.9481,
+      "margin": 0.174
+    }
+  },
+  "subcategory_margin_sorted": {
+    "Tables": -0.0856,
+    "Bookcases": -0.0302,
+    "Supplies": -0.0255,
+    "Machines": 0.0179,
+    "Chairs": 0.081,
+    "Storage": 0.0951,
+    "Phones": 0.1349,
+    "Furnishings": 0.1424,
+    "Binders": 0.1486,
+    "Appliances": 0.1687,
+    "Art": 0.2407,
+    "Accessories": 0.2505,
+    "Fasteners": 0.314,
+    "Copiers": 0.372,
+    "Envelopes": 0.4227,
+    "Paper": 0.4339,
+    "Labels": 0.4442
+  },
+  "subcategory_profit_sorted": {
+    "Tables": -17725.4811,
+    "Bookcases": -3472.556,
+    "Supplies": -1189.0995,
+    "Fasteners": 949.5182,
+    "Machines": 3384.7569,
+    "Labels": 5546.254,
+    "Art": 6527.787,
+    "Envelopes": 6964.1767,
+    "Furnishings": 13059.1436,
+    "Appliances": 18138.0054,
+    "Storage": 21278.8264,
+    "Chairs": 26590.1663,
+    "Binders": 30221.7633,
+    "Paper": 34053.5693,
+    "Accessories": 41936.6357,
+    "Phones": 44515.7306,
+    "Copiers": 55617.8249
+  },
+  "region": {
+    "Central": {
+      "sales": 501239.8908,
+      "profit": 39706.3625,
+      "avg_discount": 0.2404,
+      "margin": 0.0792
+    },
+    "East": {
+      "sales": 669851.87,
+      "profit": 89277.8017,
+      "avg_discount": 0.1459,
+      "margin": 0.1333
+    },
+    "South": {
+      "sales": 400651.275,
+      "profit": 48994.4086,
+      "avg_discount": 0.1463,
+      "margin": 0.1223
+    },
+    "West": {
+      "sales": 725457.8245,
+      "profit": 108418.4489,
+      "avg_discount": 0.1093,
+      "margin": 0.1494
+    }
+  },
+  "discount_levels": {
+    "0.0": {
+      "lines": 4798.0,
+      "sales": 1087908.47,
+      "profit": 320987.6032,
+      "margin": 0.2951,
+      "loss_share": 0.0
+    },
+    "0.1": {
+      "lines": 94.0,
+      "sales": 54369.351,
+      "profit": 9029.177,
+      "margin": 0.1661,
+      "loss_share": 0.0426
+    },
+    "0.15": {
+      "lines": 52.0,
+      "sales": 27558.5215,
+      "profit": 1418.9915,
+      "margin": 0.0515,
+      "loss_share": 0.3269
+    },
+    "0.2": {
+      "lines": 3657.0,
+      "sales": 764594.368,
+      "profit": 90337.306,
+      "margin": 0.1182,
+      "loss_share": 0.1373
+    },
+    "0.3": {
+      "lines": 227.0,
+      "sales": 103226.655,
+      "profit": -10369.2774,
+      "margin": -0.1005,
+      "loss_share": 0.9163
+    },
+    "0.32": {
+      "lines": 27.0,
+      "sales": 14493.4588,
+      "profit": -2391.1377,
+      "margin": -0.165,
+      "loss_share": 1.0
+    },
+    "0.4": {
+      "lines": 206.0,
+      "sales": 116417.784,
+      "profit": -23057.0504,
+      "margin": -0.1981,
+      "loss_share": 0.8738
+    },
+    "0.45": {
+      "lines": 11.0,
+      "sales": 5484.974,
+      "profit": -2493.1111,
+      "margin": -0.4545,
+      "loss_share": 1.0
+    },
+    "0.5": {
+      "lines": 66.0,
+      "sales": 58918.54,
+      "profit": -20506.4281,
+      "margin": -0.348,
+      "loss_share": 1.0
+    },
+    "0.6": {
+      "lines": 138.0,
+      "sales": 6644.7,
+      "profit": -5944.6552,
+      "margin": -0.8946,
+      "loss_share": 1.0
+    },
+    "0.7": {
+      "lines": 418.0,
+      "sales": 40620.282,
+      "profit": -40075.3569,
+      "margin": -0.9866,
+      "loss_share": 1.0
+    },
+    "0.8": {
+      "lines": 300.0,
+      "sales": 16963.756,
+      "profit": -30539.0392,
+      "margin": -1.8003,
+      "loss_share": 1.0
+    }
+  },
+  "band_loss_line_share": {
+    "0%": 0.0,
+    "1-20%": 0.1375,
+    "21-40%": 0.9022,
+    "41-80%": 1.0
+  },
+  "breakeven_wls_line_level": 0.22,
+  "wls_slope_margin_per_unit_discount": -1.5662,
+  "loss_by_region_discounted": {
+    "Central": -56314.885,
+    "East": -49590.6075,
+    "South": -27504.8323,
+    "West": -22720.9609
+  },
+  "all_loss_lines": 1871,
+  "all_loss_total": -156131.2857,
+  "undiscounted_loss_lines": 0,
+  "discounted_loss_share_of_all_loss": 1.0,
+  "total_profit": 286397.0217,
+  "total_sales": 2297200.8603,
+  "repeat_customer_share": 0.9849,
+  "cohort_retained_any_later_year": {
+    "2020": 0.995,
+    "2021": 0.9926,
+    "2022": 0.8824,
+    "2023": null
+  },
+  "active_customers_by_year": {
+    "2020": 595,
+    "2021": 573,
+    "2022": 638,
+    "2023": 693
+  },
+  "customers_total": 793,
+  "region_margin_at_zero_discount": {
+    "Central": 0.3131,
+    "East": 0.3099,
+    "South": 0.29,
+    "West": 0.2665
+  },
+  "region_sales_share_over_20pct_discount": {
+    "Central": 0.2576,
+    "East": 0.2178,
+    "South": 0.1765,
+    "West": 0.0235
+  },
+  "binders_loss_at_70_80pct": -38510.4964,
+  "loss_as_share_of_net_profit": 0.5452,
+  "sep_nov_dec_share": 0.429
+}

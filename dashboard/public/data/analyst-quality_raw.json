@@ -1,0 +1,154 @@
+{
+  "rows": 9994,
+  "nulls": {},
+  "dup_row_id": 0,
+  "dup_full_lines_excl_rowid": 1,
+  "dup_order_product": 8,
+  "sales_le_0": 0,
+  "qty_le_0": 0,
+  "neg_profit_lines": 1871,
+  "neg_profit_share": 0.1872,
+  "ship_before_order": 0,
+  "ship_days_range": [
+    0,
+    7
+  ],
+  "discount_values": [
+    0.0,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.32,
+    0.4,
+    0.45,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "countries": [
+    "United States"
+  ],
+  "date_range": [
+    "2020-01-03",
+    "2023-12-30"
+  ],
+  "product_ids_multi_names": 0,
+  "customer_ids_multi_names": 0,
+  "orders_multi_customer": 0,
+  "orders_multi_date": 0,
+  "postal_codes_lt5_digits": 438,
+  "sales_quantiles": {
+    "p50": 54.49,
+    "p90": 572.706,
+    "p99": 2481.6946,
+    "max": 22638.48
+  },
+  "sales_outliers_3iqr": 668,
+  "sales_outliers_3iqr_share_of_sales": 0.5081,
+  "largest_lines": [
+    {
+      "Order ID": "CA-2020-145317",
+      "Order Date": "2020-03-18",
+      "Product Name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "Sales": 22638.48,
+      "Quantity": 6,
+      "Discount": 0.5,
+      "Profit": -1811.0784
+    },
+    {
+      "Order ID": "CA-2022-118689",
+      "Order Date": "2022-10-02",
+      "Product Name": "Canon imageCLASS 2200 Advanced Copier",
+      "Sales": 17499.95,
+      "Quantity": 5,
+      "Discount": 0.0,
+      "Profit": 8399.976
+    },
+    {
+      "Order ID": "CA-2023-140151",
+      "Order Date": "2023-03-23",
+      "Product Name": "Canon imageCLASS 2200 Advanced Copier",
+      "Sales": 13999.96,
+      "Quantity": 4,
+      "Discount": 0.0,
+      "Profit": 6719.9808
+    },
+    {
+      "Order ID": "CA-2023-127180",
+      "Order Date": "2023-10-22",
+      "Product Name": "Canon imageCLASS 2200 Advanced Copier",
+      "Sales": 11199.968,
+      "Quantity": 4,
+      "Discount": 0.2,
+      "Profit": 3919.9888
+    },
+    {
+      "Order ID": "CA-2023-166709",
+      "Order Date": "2023-11-17",
+      "Product Name": "Canon imageCLASS 2200 Advanced Copier",
+      "Sales": 10499.97,
+      "Quantity": 3,
+      "Discount": 0.0,
+      "Profit": 5039.9856
+    }
+  ],
+  "worst_profit_lines": [
+    {
+      "Order ID": "CA-2022-108196",
+      "Product Name": "Cubify CubeX 3D Printer Double Head Print",
+      "Sales": 4499.985,
+      "Discount": 0.7,
+      "Profit": -6599.978
+    },
+    {
+      "Order ID": "US-2023-168116",
+      "Product Name": "Cubify CubeX 3D Printer Triple Head Print",
+      "Sales": 7999.98,
+      "Discount": 0.5,
+      "Profit": -3839.9904
+    },
+    {
+      "Order ID": "CA-2020-169019",
+      "Product Name": "GBC DocuBind P400 Electric Binding System",
+      "Sales": 2177.584,
+      "Discount": 0.8,
+      "Profit": -3701.8928
+    },
+    {
+      "Order ID": "CA-2023-134845",
+      "Product Name": "Lexmark MX611dhe Monochrome Laser Printer",
+      "Sales": 2549.985,
+      "Discount": 0.7,
+      "Profit": -3399.98
+    },
+    {
+      "Order ID": "US-2023-122714",
+      "Product Name": "Ibico EPK-21 Electric Binding System",
+      "Sales": 1889.99,
+      "Discount": 0.8,
+      "Profit": -2929.4845
+    }
+  ],
+  "top10_lines_share_of_sales": 0.0529,
+  "top10_lines_share_of_profit": 0.1562,
+  "line_margin_min_max": [
+    -2.75,
+    0.5
+  ],
+  "lines_margin_below_-100pct": 349,
+  "discount_0.8_rows": 300,
+  "exact_duplicate_row_ids": [
+    3406,
+    3407
+  ],
+  "short_postal_by_state": {
+    "Massachusetts": 135,
+    "New Jersey": 130,
+    "Connecticut": 82,
+    "Rhode Island": 56,
+    "New Hampshire": 27,
+    "Maine": 8
+  }
+}
