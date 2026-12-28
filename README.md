@@ -4,6 +4,8 @@ Interactive analytics for a US retailer: **9,994 order lines · 5,009 orders · 
 
 A rebuild of my original Tableau dashboard as a fast static web app, backed by a reproducible Python analysis and a backtested 2024 forecast. The Tableau workbook and source files are kept in [`original/`](original/).
 
+**Live dashboard:** https://arjunitdev.github.io/Sales-Dashboard-in-Tableau/
+
 ![Profit by sub-category](docs/subcategory-profit.png)
 
 ## Key insights
